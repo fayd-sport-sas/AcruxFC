@@ -1,6 +1,19 @@
 [
   {
     "titulo": "MOMENTOS REALES DEL ENTR 🔥 Desliza 👉",
+    "fecha": "2026-12-26T15:09:10.885406+00:00",
+    "carpeta": "carrusel_20260919_174846",
+    "slides": [
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20260919_174846/01_portada.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20260919_174846/02_trabajo_en_equipo.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20260919_174846/03_tecnica_y_sacrific.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20260919_174846/04_formamos_futuro.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20260919_174846/05_seguimos_creciendo.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20260919_174846/06_cta_final.png"
+    ]
+  },
+  {
+    "titulo": "MOMENTOS REALES DEL ENTR 🔥 Desliza 👉",
     "fecha": "2026-12-26T15:08:57.606453+00:00",
     "carpeta": "carrusel_20260916_184113",
     "slides": [
