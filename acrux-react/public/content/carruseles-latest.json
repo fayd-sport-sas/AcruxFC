@@ -1,6 +1,19 @@
 [
   {
     "titulo": "MOMENTOS REALES DEL ENTR 🔥 Desliza 👉",
+    "fecha": "2026-12-26T15:15:05.403171+00:00",
+    "carpeta": "carrusel_20261211_072920",
+    "slides": [
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261211_072920/01_portada.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261211_072920/02_trabajo_en_equipo.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261211_072920/03_tecnica_y_sacrific.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261211_072920/04_formamos_futuro.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261211_072920/05_seguimos_creciendo.png",
+      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261211_072920/06_cta_final.png"
+    ]
+  },
+  {
+    "titulo": "MOMENTOS REALES DEL ENTR 🔥 Desliza 👉",
     "fecha": "2026-12-26T15:14:51.774457+00:00",
     "carpeta": "carrusel_20261208_040031",
     "slides": [
@@ -140,19 +153,6 @@
       "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261107_191631/04_formamos_futuro.png",
       "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261107_191631/05_seguimos_creciendo.png",
       "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261107_191631/06_cta_final.png"
-    ]
-  },
-  {
-    "titulo": "MOMENTOS REALES DEL ENTR 🔥 Desliza 👉",
-    "fecha": "2026-12-26T15:12:23.754181+00:00",
-    "carpeta": "carrusel_20261104_210512",
-    "slides": [
-      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261104_210512/01_portada.png",
-      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261104_210512/02_trabajo_en_equipo.png",
-      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261104_210512/03_tecnica_y_sacrific.png",
-      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261104_210512/04_formamos_futuro.png",
-      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261104_210512/05_seguimos_creciendo.png",
-      "https://raw.githubusercontent.com/fayd-sport-sas/pagina-web-acrux/main/acrux-react/public/carruseles/carrusel_20261104_210512/06_cta_final.png"
     ]
   }
 ]
