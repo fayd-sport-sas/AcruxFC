@@ -1,0 +1,119 @@
+{
+  "tendencias_producto": [
+    {
+      "tendencia": "Velocity edit / highlight edit",
+      "descripcion": "Clips de jugadas y goles cortados al ritmo del beat con speed ramps que aceleran y frenan en el momento clave (dribble, remate, gol).",
+      "fuente": "Ambas"
+    },
+    {
+      "tendencia": "Aura edit",
+      "descripcion": "Presenta al jugador como figura dominante usando cámara lenta, color intenso y audio con reverb para generar sensación de 'aura' o superioridad en cancha.",
+      "fuente": "TikTok"
+    },
+    {
+      "tendencia": "Drill con overlay táctico",
+      "descripcion": "Video de ejercicio/drill con flechas, círculos y texto superpuesto que explica el gesto técnico o la formación para que el espectador entienda qué mirar.",
+      "fuente": "Ambas"
+    },
+    {
+      "tendencia": "Reto/Challenge 1v1 o duo",
+      "descripcion": "Desafíos cortos entre jugadores (precisión, dominadas, duelos) con marcador visible y resultado al final.",
+      "fuente": "TikTok"
+    },
+    {
+      "tendencia": "POV de formación juvenil",
+      "descripcion": "Formato en primera persona que mete al espectador en la experiencia del jugador en cancha o en una jugada decisiva.",
+      "fuente": "Ambas"
+    },
+    {
+      "tendencia": "Reel institucional estilo magazine",
+      "descripcion": "Cobertura de fecha/torneo con estadísticas, MVP y entrevistas breves, útil para mostrar procesos formativos y captación.",
+      "fuente": "Instagram"
+    },
+    {
+      "tendencia": "Clip de recruiting/highlight reel",
+      "descripcion": "Reel enfocado en mostrar las mejores jugadas de un jugador específico con overlay de nombre, posición y datos para ojeadores.",
+      "fuente": "Ambas"
+    }
+  ],
+  "tendencias_contenido": [
+    {
+      "formato": "Pregunta o afirmación polémica en el primer frame ('Nadie te dice esto sobre...')",
+      "descripcion": "Genera curiosidad inmediata y obliga a quedarse para resolver la intriga.",
+      "plataforma": "Instagram/TikTok"
+    },
+    {
+      "formato": "Acción explosiva desde el segundo 0 (gol, atajada, choque)",
+      "descripcion": "El cerebro reacciona al movimiento brusco, deteniendo el scroll antes de pensar.",
+      "plataforma": "Instagram/TikTok"
+    },
+    {
+      "formato": "POV / 'cuando tu equipo depende de ti'",
+      "descripcion": "Mete al espectador directamente en la situación emocional, generando identificación instantánea.",
+      "plataforma": "Instagram/TikTok"
+    },
+    {
+      "formato": "Antes/después visual inmediato",
+      "descripcion": "Promete una transformación verificable, lo que motiva a ver el resultado.",
+      "plataforma": "Instagram/TikTok"
+    },
+    {
+      "formato": "Texto grande con dato o cifra impactante",
+      "descripcion": "Funciona incluso sin sonido y comunica el valor del video en milisegundos.",
+      "plataforma": "Instagram/TikTok"
+    },
+    {
+      "formato": "Reto/duelo con marcador visible desde el inicio",
+      "descripcion": "",
+      "plataforma": "Instagram/TikTok"
+    },
+    {
+      "formato": "Música: Phonk / Brazilian funk agresivo",
+      "descripcion": "Dominante en edits de jugadas y goles; se usa para drops sincronizados con el contacto del balón o la celebración.",
+      "plataforma": "Reels"
+    },
+    {
+      "formato": "Música: Montagem / funk brasileño (slowed)",
+      "descripcion": "Tendencia que pasó de bailes a edits de fútbol, usada en transiciones y loops al final del clip.",
+      "plataforma": "Reels"
+    },
+    {
+      "formato": "Música: Afrobeats / reggaetón energético",
+      "descripcion": "Soundtrack oficial de eventos futbolísticos grandes, útil para contenido festivo o de celebración de goles.",
+      "plataforma": "Reels"
+    },
+    {
+      "formato": "Música: Audio original con voz en off motivacional",
+      "descripcion": "Para reels de entrenamiento/drills donde el coach explica la técnica mientras se ve el ejercicio.",
+      "plataforma": "Reels"
+    },
+    {
+      "formato": "Música: Sonidos trending de la plataforma (no necesariamente de fútbol)",
+      "descripcion": "Se recomienda usar siempre audio en tendencia del momento para maximizar alcance algorítmico.",
+      "plataforma": "Reels"
+    }
+  ],
+  "sugerencias_campana": [
+    "Estructura el reel en: hook (0-2 seg) → jugada/valor → payoff → CTA final.",
+    "Corta cada clip para que la acción clave caiga exactamente en un beat marker de la música.",
+    "Aplica speed ramp tipo 'Hero': desacelera al 10-20% justo antes del momento clave y acelera de nuevo tras el impacto.",
+    "Limita el texto en pantalla a 6 palabras o menos por overlay, en zona central segura para evitar la interfaz de la app.",
+    "Usa una sola zona de texto por frame (nunca superpongas overlay y subtítulos al mismo tiempo).",
+    "Deja cada texto visible entre 2-4 segundos para que se alcance a leer sin pausar.",
+    "Prioriza comprensión antes que estilo: establece la jugada, resalta el toque decisivo y añade el efecto visual al final.",
+    "Exporta en 60fps cuando el edit incluya cámara lenta o speed ramps para mantener fluidez.",
+    "Cierra siempre con una llamada a la acción específica y medible (seguir, comentar, inscribirse a prueba)."
+  ],
+  "ideas_contenido": [
+    "Velocity edit de 20-25 seg con los mejores goles/jugadas de la semana del Sub-17 de Acrux FC, cortado a phonk/funk brasileño con speed ramp en cada definición.",
+    "Drill con overlay táctico: ejercicio de primer toque grabado desde arriba con flechas animadas marcando apoyo de pierna y ángulo de cadera, texto 'mira esto antes de intentarlo'.",
+    "Reto 1v1 entre dos juveniles de la cantera (precisión a los palos o regate en cono) con marcador en pantalla y hook 'el que pierde hace 20 flexiones'.",
+    "POV 'Es tu primer entrenamiento en Acrux FC' mostrando cancha, recibimiento del cuerpo técnico y primer ejercicio, ideal para captar nuevos jugadores.",
+    "Antes/después de un jugador de la academia mostrando evolución técnica en 3 meses, con texto de progreso y CTA 'agenda tu prueba gratis'.",
+    "Aura edit de un jugador destacado del equipo en cámara lenta con color intenso, texto 'Sub-17 de Sibaté' y cierre con logo/CTA de inscripción.",
+    "Reel estilo magazine de fecha de torneo: estadísticas del partido, MVP de la cantera y clip de la jugada más viral del día.",
+    "Hook con pregunta polémica: '¿Por qué en Sibaté no hay más jugadores profesionales?' seguido de la propuesta formativa de Acrux FC como respuesta.",
+    "Duelo de habilidad entre entrenador y jugador juvenil (picado/dominadas) con sonido trending, cerrando con invitación a sumarse a la cantera."
+  ],
+  "fecha_publicacion": "2026-12-27T04:10:01.331602+00:00"
+}
