@@ -1,112 +1,118 @@
 {
   "tendencias_producto": [
     {
-      "tendencia": "Edits de velocidad (velocity edits)",
-      "descripcion": "Clips de jugadas o gestos técnicos con rampas de velocidad sincronizadas al beat: aceleración, freno antes del momento clave y aceleración de nuevo en la definición o celebración.",
+      "tendencia": "Velocity edit de jugador",
+      "descripcion": "Montajes con speed ramps sincronizados al beat de la música, mostrando regates o definiciones que aceleran y frenan en el momento clave.",
       "fuente": "Ambas"
     },
     {
-      "tendencia": "Training/skill breakdown con overlay táctico",
-      "descripcion": "Cámara lenta de un gesto técnico (giro, control, remate) con textos en pantalla que explican la técnica paso a paso.",
-      "fuente": "Ambas"
-    },
-    {
-      "tendencia": "Aura edit / POV edit",
-      "descripcion": "El jugador se presenta como figura dominante mediante slow motion, grading de color y audio con reverb, o se filma en POV como si el espectador viviera la jugada.",
+      "tendencia": "POV headcam de entrenamiento",
+      "descripcion": "Grabación en primera persona durante un drill, con overlay de texto explicando el objetivo táctico del ejercicio.",
       "fuente": "TikTok"
     },
     {
-      "tendencia": "Antes/después o reto de habilidad",
-      "descripcion": "Comparación de progreso técnico o reto cronometrado (ej. toques, precisión de pase) con resultado visible desde el primer segundo.",
+      "tendencia": "Antes/después de un jugador",
+      "descripcion": "Comparación de nivel técnico o físico entre dos momentos, usada para mostrar progreso en la cantera.",
       "fuente": "Ambas"
     },
     {
-      "tendencia": "Bromance / dúo y humor de vestuario",
-      "descripcion": "Contenido ligero entre compañeros, bromas o retos grabados con el celular, sin producción elaborada, pensado para generar etiquetados en comentarios.",
+      "tendencia": "Reto o challenge de habilidad",
+      "descripcion": "Desafío medible (número de toques, precisión de tiro) que invita a otros jugadores o academias a replicarlo y etiquetar.",
       "fuente": "Ambas"
     },
     {
-      "tendencia": "Trailer de 30 segundos de partido/entrenamiento",
-      "descripcion": "Estructura tipo tráiler: Hook / Stakes / Momento alto / Tease / CTA, con speed ramp en la jugada clave y cierre con CTA urgente.",
+      "tendencia": "Detrás de cámaras / vida de academia",
+      "descripcion": "Clips casuales de entrenamiento, bromas entre jugadores y personalidad del cuerpo técnico, formato que humaniza al club.",
+      "fuente": "Instagram"
+    },
+    {
+      "tendencia": "Explicador táctico sin rostro",
+      "descripcion": "Narración en off o texto animado explicando una jugada, sistema táctico o anécdota curiosa del fútbol formativo.",
+      "fuente": "TikTok"
+    },
+    {
+      "tendencia": "Celebración o baile trend",
+      "descripcion": "Jugadores replican un trend viral de baile o celebración tras anotar un gol en entrenamiento o amistoso.",
       "fuente": "Ambas"
     }
   ],
   "tendencias_contenido": [
     {
-      "formato": "Acción física inesperada en el primer frame",
-      "descripcion": "Rompe el patrón visual del feed y genera curiosidad inmediata antes de que el pulgar siga deslizando.",
+      "formato": "Mostrar el resultado/gol antes de explicar cómo se logró",
+      "descripcion": "Genera curiosidad inmediata sobre el 'cómo' y retiene al espectador para ver la explicación.",
       "plataforma": "Instagram/TikTok"
     },
     {
-      "formato": "Texto grande en pantalla con una afirmación o número (ej. '3 errores que...')",
-      "descripcion": "Funciona en silencio (sound-off) y entrega una promesa clara en menos de 3 segundos.",
+      "formato": "Texto POV fijo desde el primer fotograma",
+      "descripcion": "Funciona aunque el video se vea sin audio y comunica el contexto en menos de un segundo.",
       "plataforma": "Instagram/TikTok"
     },
     {
-      "formato": "Mito o creencia común desmentida ('Deja de hacer esto...')",
-      "descripcion": "Genera tensión cognitiva que obliga a seguir viendo para resolver la contradicción.",
+      "formato": "Movimiento brusco o zoom repentino en el segundo 1",
+      "descripcion": "El cambio visual abrupto interrumpe el scroll automático del usuario.",
       "plataforma": "Instagram/TikTok"
     },
     {
-      "formato": "Resultado/payoff visible desde el frame 1",
-      "descripcion": "El espectador ve la recompensa antes de decidir si se queda, reduciendo la tasa de skip.",
+      "formato": "Pregunta directa o provocadora en pantalla",
+      "descripcion": "Activa la necesidad de respuesta del espectador y lo compromete a seguir viendo.",
       "plataforma": "Instagram/TikTok"
     },
     {
-      "formato": "Pregunta o 'curiosity gap'",
-      "descripcion": "El cerebro exige cierre informativo, manteniendo la atención hasta la respuesta.",
+      "formato": "Mirada fija a cámara en silencio por 1-2 segundos",
+      "descripcion": "Crea tensión y expectativa antes de que ocurra la acción.",
       "plataforma": "Instagram/TikTok"
     },
     {
-      "formato": "POV / primera persona en una jugada o entrenamiento",
-      "descripcion": "Pone al espectador dentro de la acción, generando identificación inmediata.",
+      "formato": "Frase corta y directa de menos de 16 palabras como primera línea hablada",
+      "descripcion": "Cabe dentro de la ventana crítica de 3 segundos sin perder al espectador.",
       "plataforma": "Instagram/TikTok"
     },
     {
-      "formato": "Música: Funk brasileño y phonk agresivo",
-      "descripcion": "En la fase de aceleración/clímax del edit, sincronizado con speed ramps y cortes rápidos.",
+      "formato": "Música: Phonk / funk brasileño slowed",
+      "descripcion": "Momento de máxima tensión o jugada de habilidad, suele ir en el clímax del edit de jugador.",
       "plataforma": "Reels"
     },
     {
-      "formato": "Música: Montagem (slowed/super slowed)",
-      "descripcion": "En jugadas emotivas o de celebración, para dar sensación de grandeza o 'aura' al jugador.",
+      "formato": "Música: Pistas bass-driven de alta energía",
+      "descripcion": "Transiciones rápidas y montajes de múltiples jugadas consecutivas.",
       "plataforma": "Reels"
     },
     {
-      "formato": "Música: Himnos/anthems de estadio con energía épica",
-      "descripcion": "En resúmenes de gol o compilaciones de highlights y victorias.",
+      "formato": "Música: Sonidos tipo himno/stadium (estilo 'Hala Madrid')",
+      "descripcion": "Clímax de gol o jugada decisiva, para transmitir dominio y épica.",
       "plataforma": "Reels"
     },
     {
-      "formato": "Música: Dembow/reguetón viral asociado a jugadores",
-      "descripcion": "En edits de jugador individual, especialmente los que buscan asociarse a tendencias ya virales del tema musical.",
+      "formato": "Música: Canciones slowed/reverb para 'aura edit'",
+      "descripcion": "Presentación de un jugador de forma casi heroica, en cámara lenta con color grading.",
       "plataforma": "Reels"
     },
     {
-      "formato": "Música: Audio reflexivo/instrumental (piano, ambient)",
-      "descripcion": "En clips de nostalgia, cierre de temporada o mensajes emotivos de formación/club.",
+      "formato": "Música: Audios oficiales o remixes ligados al Mundial 2026",
+      "descripcion": "Ganchos de actualidad para aprovechar el tráfico del tema futbolístico del momento.",
       "plataforma": "Reels"
     }
   ],
   "sugerencias_campana": [
-    "Cortar clips siguiendo los marcadores de beat de la pista elegida, no al tiempo de reloj.",
-    "Aplicar rampa de velocidad: frenar al 10-20% de velocidad justo antes del momento clave y volver a la normalidad o acelerar después de este.",
-    "Mantener el hook (gancho visual + promesa) dentro de los primeros 3 segundos, antes de cualquier intro o logo.",
-    "Insertar subtítulos quemados en pantalla, máximo 2 líneas visibles a la vez.",
-    "Cambiar de escena cada 2-4 segundos durante la fase de 'entrega de valor' para sostener la retención.",
-    "Cerrar con una escena de celebración o remate y un CTA claro en los últimos 3-5 segundos (seguir, comentar, guardar o 'link en bio').",
-    "Grabar en 60fps cualquier clip que incluya cámara lenta o speed ramp para mantener fluidez.",
-    "Mantener una identidad visual consistente (misma paleta de color, misma tipografía, mismo estilo de música) entre reels para reforzar marca."
+    "Definir el hook de los primeros 3 segundos antes de grabar el guion o la jugada.",
+    "Cortar cada 1.5 a 3 segundos en tutoriales o drills para mantener el ritmo de retención.",
+    "Aplicar speed ramp: velocidad normal antes de la acción, bajar a 10-20% en el instante clave (gol, regate) y acelerar de nuevo al salir.",
+    "Quemar subtítulos/texto en pantalla desde el inicio, ya que gran parte del público ve sin sonido.",
+    "Sincronizar los cortes de clip con los golpes (beats) de la música elegida.",
+    "Cerrar con un CTA claro en los últimos 3-5 segundos (guardar, compartir, comentar o 'síguenos para más').",
+    "Grabar varias tomas de apoyo (distintos ángulos) para poder construir la rampa de velocidad en edición.",
+    "Publicar con frecuencia mínima de 3 reels por semana para sostener el alcance del algoritmo."
   ],
   "ideas_contenido": [
-    "POV del arquero rival antes de un remate de un jugador Sub-17 de Acrux FC, con speed ramp justo en el golpeo del balón y texto '¿Tú podrías pararlo?'",
-    "Antes/después de un jugador de la cantera: primer entrenamiento vs. su nivel actual, con gancho de texto 'De no tocar el balón a esto en 6 meses'.",
-    "Reto cronometrado de toques o control orientado entre dos categorías (ej. Sub-15 vs Sub-17) con marcador en pantalla y CTA 'Ven a intentarlo en Acrux FC'.",
-    "Drill técnico explicado con overlay táctico (flechas y texto) mostrando un ejercicio real de la academia, cerrando con 'Así entrenamos en Sibaté todos los días'.",
-    "Edit de velocidad (velocity edit) de los mejores goles/jugadas de la semana de la cantera Sub-17, musicalizado con montagem o phonk, cerrando con CTA de pruebas/inscripciones.",
-    "Momento de 'aura edit' de un jugador destacado de la academia en cámara lenta con grading cinematográfico, texto '¿El próximo crack de Sibaté?'.",
-    "Humor de vestuario/bromance entre jugadores Sub-17 para mostrar el ambiente de la academia y generar etiquetados tipo 'tag a tu dupla'.",
-    "Mini-tráiler de 30 segundos de un microciclo de entrenamiento (Hook/Momento alto/CTA) mostrando intensidad física y técnica, cerrando con 'Agenda tu prueba gratis'."
+    "POV headcam de un jugador Sub-17 de Acrux FC ejecutando un drill de definición, con overlay de texto mostrando el objetivo táctico del ejercicio.",
+    "Velocity edit de los mejores goles de la semana en los entrenamientos de Acrux FC, con speed ramp en cada definición y música tipo phonk slowed.",
+    "Antes/después de un jugador de la cantera mostrando su evolución técnica en 3 meses de academia.",
+    "Reto de precisión: 5 intentos de gol desde el punto penal, grabado en POV, invitando a otras academias de Soacha y Bogotá a superar la marca.",
+    "Detrás de cámaras de un día típico de entrenamiento en Sibaté: llegada, calentamiento, drill táctico y broma final entre compañeros.",
+    "Explicador corto sin rostro sobre una jugada táctica enseñada en Acrux FC, con texto animado tipo 'el movimiento que nadie nota pero que define el partido'.",
+    "Celebración grupal de gol en amistoso replicando el trend de baile viral del momento, etiquetando la academia.",
+    "Gancho 'mostrar el resultado primero': abrir con el golazo de un Sub-17 y luego explicar cómo se entrenó esa jugada específica en la semana.",
+    "Clip de captación: un entrenador hablando a cámara con gancho directo tipo 'si tu hijo tiene entre 13 y 17 años y quiere jugar en serio, mira esto' seguido de imágenes de entrenamiento y CTA de inscripción."
   ],
-  "fecha_publicacion": "2026-12-31T12:04:41.742097+00:00"
+  "fecha_publicacion": "2027-01-01T09:34:05.709113+00:00"
 }
